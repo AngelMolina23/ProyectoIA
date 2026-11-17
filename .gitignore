@@ -1,0 +1,20 @@
+# Unity temporary files
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Mm]emoryCaptures/
+/[Ll]ogs/
+/[Uu]serSettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]ultiScene/
+.vs/
+*.csproj
+*.unitypackage
+
+# Python & Jupyter notebooks cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,16 @@
+names:
+- apple
+- banana
+- broccoli
+- carrot
+- orange
+nc: 5
+roboflow:
+  license: Private
+  project: nutriar-dataset
+  url: https://app.roboflow.com/angelmolina23s-workspace/nutriar-dataset/1
+  version: 1
+  workspace: angelmolina23s-workspace
+test: ../test/images
+train: ../train/images
+val: ../valid/images

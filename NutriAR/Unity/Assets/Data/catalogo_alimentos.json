@@ -1,0 +1,64 @@
+{
+  "alimentos": [
+    {
+      "id": 0,
+      "clase_yolo": "apple",
+      "nombre": "Manzana (Malus domestica)",
+      "descripcion": "Fruta pomácea de textura crujiente y sabor que varía de dulce a ácido según su variedad. Es uno de los alimentos más consumidos mundialmente por su facilidad de transporte, larga vida de anaquel y alto contenido de fibra soluble, especialmente pectina concentrada en su cáscara.",
+      "funcion_principal": "Aporte de fibra dietética soluble, hidratación y regulación del tránsito intestinal como colación saludable.",
+      "caracteristicas": [
+        "Aporta aproximadamente 52 kcal por cada 100 gramos.",
+        "Rica en antioxidantes como la quercetina y vitamina C.",
+        "Índice glucémico bajo (aprox. 36), ideal para liberación gradual de energía."
+      ]
+    },
+    {
+      "id": 1,
+      "clase_yolo": "banana",
+      "nombre": "Plátano (Musa paradisiaca)",
+      "descripcion": "Fruta tropical alargada y carnosa protegida por una cáscara fibrosa fácil de desprender. Destaca por su densidad energética y su riqueza en carbohidratos de rápida absorción y minerales esenciales, siendo ampliamente utilizada por deportistas y estudiantes para reponer energía de manera inmediata.",
+      "funcion_principal": "Suministro rápido de energía muscular y reposición de electrolitos para prevenir calambres.",
+      "caracteristicas": [
+        "Alto contenido de potasio (aprox. 358 mg por cada 100 gramos).",
+        "Aporta alrededor de 89 kcal y 23 g de carbohidratos por cada 100 gramos.",
+        "Fuente destacada de vitamina B6 para el metabolismo energético."
+      ]
+    },
+    {
+      "id": 2,
+      "clase_yolo": "broccoli",
+      "nombre": "Brócoli (Brassica oleracea var. italica)",
+      "descripcion": "Hortaliza crucífera formada por ramilletes verdes densos y carnosos sobre un tallo fibroso comestible. Se distingue por su elevada concentración de vitaminas, minerales y compuestos fitoquímicos bioactivos que fortalecen las defensas celulares y aportan saciedad con un contenido calórico sumamente bajo.",
+      "funcion_principal": "Provisión de micronutrientes antioxidantes, fibra insoluble y soporte al metabolismo celular e inmunológico.",
+      "caracteristicas": [
+        "Aporta apenas 34 kcal por cada 100 gramos con alto poder saciante.",
+        "Excelente fuente de vitamina C (89 mg/100g) y vitamina K (102 mcg/100g).",
+        "Contiene sulforafano y glucosinolatos con propiedades protectoras celulares."
+      ]
+    },
+    {
+      "id": 3,
+      "clase_yolo": "carrot",
+      "nombre": "Zanahoria (Daucus carota)",
+      "descripcion": "Raíz tuberosa alargada de textura crujiente y característico color naranja intenso derivado de su alta concentración de carotenoides naturales. Es una hortaliza versátil que puede consumirse cruda o cocida, reconocida principalmente por ser precursora directa de la vitamina A en el organismo humano.",
+      "funcion_principal": "Síntesis de retinol (vitamina A) para el mantenimiento de la visión normal y la salud de la piel y mucosas.",
+      "caracteristicas": [
+        "Rica en betacarotenos, cubriendo más del 100% del requerimiento diario de vitamina A por porción.",
+        "Aporta alrededor de 41 kcal y 2.8 g de fibra dietética por cada 100 gramos.",
+        "Contiene luteína y antioxidantes que protegen los fotorreceptores oculares."
+      ]
+    },
+    {
+      "id": 4,
+      "clase_yolo": "orange",
+      "nombre": "Naranja (Citrus × sinensis)",
+      "descripcion": "Fruto cítrico hesperidio de corteza porosa con aceites esenciales aromáticos y pulpa dividida en gajos jugosos. Es reconocida globalmente por su elevado aporte de micronutrientes antioxidantes y su alto porcentaje de agua, consumiéndose tanto fresca en gajos como en jugos naturales.",
+      "funcion_principal": "Fortalecimiento del sistema inmunológico y mejora en la absorción digestiva de hierro no hemo.",
+      "caracteristicas": [
+        "Cubre más del 50% del requerimiento diario de vitamina C por cada 100 gramos.",
+        "Compuesta en un 86% por agua con solo 47 kcal por cada 100 gramos.",
+        "Contiene flavonoides cítricos como la hesperidina con efecto antioxidante."
+      ]
+    }
+  ]
+}
